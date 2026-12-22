@@ -33,7 +33,7 @@
     "@types/classnames": "^2.3.4",
     "@types/pdf-parse": "^1.1.5",
     "@types/wicg-file-system-access": "^2023.10.7",
-    "@unrar-browser/core": "1.0.3-alpha.1763050400.0",
+    "@unrar-browser/core": "1.0.3",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^1.2.0",
     "@zip.js/zip.js": "^2.27.0",
